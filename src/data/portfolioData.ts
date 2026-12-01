@@ -234,7 +234,7 @@ export const PORTFOLIO_DATA = {
       client: "Diverse SME Portfolio (Adzpire)",
       category: "Paid Ads",
       location: "Remote / UAE & India",
-      period: "Ongoing",
+      period: "Freelance",
       overview:
         "Managed Google Search, Display, and Meta campaigns for clients in education, healthcare, salon services, and trading across Jonito Crown, Alfitrah, Britcare, Shalco, and Zuhoor.",
       challenge:
@@ -311,7 +311,7 @@ export const PORTFOLIO_DATA = {
       skills: ["Instagram Ads", "Facebook Ads", "Brand Awareness", "Content Production", "Reels", "WordPress SEO"],
     },
     {
-      role: "Freelance Performance Marketer",
+      role: "Freelance Digital Marketer",
       company: "Adzpire Advertising",
       location: "Remote",
       period: "Freelance",
