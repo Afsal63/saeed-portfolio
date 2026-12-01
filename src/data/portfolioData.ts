@@ -104,7 +104,7 @@ export const PORTFOLIO_DATA = {
       client: "AIPSOFT (Tadkeer Information Solution)",
       category: "Analytics & CAPI",
       location: "Remote (Abu Dhabi, UAE)",
-      period: "05/2026 – 10/2026",
+      period: "05/2026 – 11/2026",
       overview:
         "Engineered a high-intent Meta Lead Generation system for enterprise software, backed by server-side Meta Conversions API (CAPI) for lossless CRM tracking and real-time sales pipeline visibility.",
       challenge:
@@ -260,7 +260,7 @@ export const PORTFOLIO_DATA = {
       role: "Digital Marketing Specialist",
       company: "Tadkeer Information Solution",
       location: "Remote (Abu Dhabi, UAE)",
-      period: "05/2026 – 10/2026",
+      period: "05/2026 – 11/2026",
       type: "Full-Time",
       description:
         "Leading growth marketing, paid acquisition, and conversion tracking infrastructure for software and tech products including AIPSOFT.",
@@ -276,9 +276,26 @@ export const PORTFOLIO_DATA = {
     },
     {
       role: "Digital Marketing Executive",
+      company: "Maco Ads (Advertising Agency)",
+      location: "Pattambi, Kerala, India",
+      period: "09/2025 – 04/2026",
+      type: "Agency",
+      description:
+        "Spearheaded multi-channel campaigns for clients in food manufacturing, education, travel, and trading including Thanima Food Industries, Maco Media Campus, Leadz Businessmen Services, and Prestige Travels.",
+      achievements: [
+        "Scaled Thanima Food Industries: Instagram views grew from 208.5K to 816.2K, Instagram reach from 112.5K to 516.6K, and Facebook views from 295.3K to 809.5K (October to December 2025) with monthly performance reports.",
+        "Generated 86 Meta leads in a single campaign for Thanima in October 2025.",
+        "Ran the December 2025 admission campaign for Maco Media Campus on Meta, sparking 45 high-intent messaging conversations.",
+        "Designed and SEO-optimized macomediacampus.com using WordPress.",
+        "Produced and appeared in on-camera Reels to multiply organic reach, building unified content calendars for streamlined client delivery.",
+      ],
+      skills: ["Instagram Ads", "Facebook Ads", "Brand Awareness", "Content Production", "Reels", "WordPress SEO"],
+    },
+    {
+      role: "Digital Marketing Executive",
       company: "Motion Digital Ads",
       location: "Guruvayoor, Kerala, India",
-      period: "11/2025 – 04/2026",
+      period: "06/2025 – 08/2025",
       type: "Agency",
       description:
         "Managed high-impact client accounts across travel, education, hospitality, and logistics, steering paid ads, landing pages, and creative shoots.",
@@ -292,23 +309,6 @@ export const PORTFOLIO_DATA = {
         "Delivered Meta Ads and content for clients: La Ray Glass and Deco, Bhasuri Inn, Audio Miqueas Recording Studio and Production House, and Cargofam Logistics Service.",
       ],
       skills: ["Meta Ads", "Lead Generation", "WordPress", "Elementor", "Client Management", "Creative Direction"],
-    },
-    {
-      role: "Digital Marketing Executive",
-      company: "Maco Ads (Advertising Agency)",
-      location: "Pattambi, Kerala, India",
-      period: "05/2025 – 10/2025",
-      type: "Agency",
-      description:
-        "Spearheaded multi-channel campaigns for clients in food manufacturing, education, travel, and trading including Thanima Food Industries, Maco Media Campus, Leadz Businessmen Services, and Prestige Travels.",
-      achievements: [
-        "Scaled Thanima Food Industries: Instagram views grew from 208.5K to 816.2K, Instagram reach from 112.5K to 516.6K, and Facebook views from 295.3K to 809.5K (October to December 2025) with monthly performance reports.",
-        "Generated 86 Meta leads in a single campaign for Thanima in October 2025.",
-        "Ran the December 2025 admission campaign for Maco Media Campus on Meta, sparking 45 high-intent messaging conversations.",
-        "Designed and SEO-optimized macomediacampus.com using WordPress.",
-        "Produced and appeared in on-camera Reels to multiply organic reach, building unified content calendars for streamlined client delivery.",
-      ],
-      skills: ["Instagram Ads", "Facebook Ads", "Brand Awareness", "Content Production", "Reels", "WordPress SEO"],
     },
     {
       role: "Freelance Digital Marketer",
